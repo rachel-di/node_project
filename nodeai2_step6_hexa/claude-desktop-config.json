@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "mongpt": {
+      "command": "node",
+      "args": ["--import", "tsx/esm", "/chemin/absolu/vers/nodeai2/src/adapters/mcp/server.ts"],
+      "env": {
+        "OLLAMA_URL": "http://localhost:11434",
+        "EMBED_MODEL": "nomic-embed-text"
+      }
+    }
+  }
+}
